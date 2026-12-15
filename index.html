@@ -41,7 +41,7 @@ nav{position:sticky;top:14px;z-index:30;margin-top:14px;height:62px;border-radiu
 .navlinks a.act{color:var(--text);background:color-mix(in srgb,var(--text) 8%,transparent)}
 .navtools{justify-self:end;display:flex;align-items:center;gap:8px}
 .navcv{font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:10px;background:var(--ink);color:var(--ink-text)}.navcv:hover{text-decoration:none;opacity:.88}
-.iconbtn{min-width:40px;height:40px;padding:0 10px;border-radius:10px;border:1px solid var(--stroke);background:transparent;color:var(--text);display:grid;place-items:center;cursor:pointer;font:600 12px inherit;font-family:inherit}
+.iconbtn{min-width:40px;height:40px;padding:0 10px;border-radius:10px;border:1px solid var(--stroke);background:transparent;color:var(--text);display:grid;place-items:center;cursor:pointer;font-family:inherit;font-size:12px;font-weight:600}
 .iconbtn:hover{background:var(--glass)}
 #menu{display:none}
 @media(max-width:760px){nav{grid-template-columns:1fr auto;padding-left:20px}#menu{display:grid}#kbtn{display:none}
@@ -73,7 +73,7 @@ section{padding-top:84px}
 h2{font-size:30px;font-weight:800;margin:0 0 6px;letter-spacing:-.02em}
 .kicker{color:var(--muted);margin:0 0 22px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
-.tab{border:1px solid var(--stroke);background:var(--glass);color:var(--text);border-radius:99px;padding:8px 17px;font:500 14px inherit;font-family:inherit;cursor:pointer}
+.tab{border:1px solid var(--stroke);background:var(--glass);color:var(--text);border-radius:99px;padding:8px 17px;font-family:inherit;font-size:14px;font-weight:500;cursor:pointer}
 .tab[aria-pressed=true]{background:var(--ink);border-color:transparent;color:var(--ink-text)}
 #focus{color:var(--muted);font-size:15px;margin:0 0 22px;min-height:26px}
 
@@ -91,7 +91,7 @@ h2{font-size:30px;font-weight:800;margin:0 0 6px;letter-spacing:-.02em}
 .card p{margin:0 0 14px}
 .m{display:inline-block;font-weight:700;font-size:13px;color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,transparent);padding:4px 12px;border-radius:99px;margin:0 6px 8px 0}
 .stack{font-size:13px;color:var(--muted);margin:4px 0 16px}
-.open{margin-top:auto;align-self:flex-start;background:none;border:0;padding:0;color:var(--accent);font:700 14px inherit;font-family:inherit;cursor:pointer}
+.open{margin-top:auto;align-self:flex-start;background:none;border:0;padding:0;color:var(--accent);font-family:inherit;font-size:14px;font-weight:700;cursor:pointer}
 
 .more{border-radius:24px;padding:4px 24px;margin-top:14px}
 .more a{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-bottom:1px solid var(--stroke);color:var(--text)}
@@ -120,7 +120,7 @@ dialog h3{font-size:26px;margin:6px 0 14px;letter-spacing:-.02em}
 dl{margin:0 0 14px;font-size:15px}dt{font-weight:700;margin-top:12px}dd{margin:2px 0 0;color:var(--muted)}
 .links{font-size:14px;font-weight:600}.private{color:var(--muted);font-weight:500}
 #pal{max-width:560px;padding:14px;top:12vh;margin-top:0}
-#q{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--stroke);background:transparent;color:var(--text);font:16px inherit;font-family:inherit}
+#q{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--stroke);background:transparent;color:var(--text);font-family:inherit;font-size:16px}
 #res{list-style:none;margin:10px 0 0;padding:0;max-height:50vh;overflow:auto}
 #res li{padding:10px 14px;border-radius:10px;cursor:pointer;font-size:15px}
 #res li.on{background:color-mix(in srgb,var(--accent) 16%,transparent)}
@@ -201,7 +201,7 @@ dl{margin:0 0 14px;font-size:15px}dt{font-weight:700;margin-top:12px}dd{margin:2
 </div>
 
 <dialog id="dlg" aria-label="Project case study"></dialog>
-<dialog id="pal" aria-label="Search"><input id="q" placeholder="Jump to a project, section or link…" autocomplete="off"><ul id="res"></ul></dialog>
+<dialog id="pal" aria-label="Search"><input id="q" aria-label="Search" placeholder="Jump to a project, section or link…" autocomplete="off"><ul id="res"></ul></dialog>
 
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
